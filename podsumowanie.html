@@ -1,0 +1,1052 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Wprowadzenie do STRUTS 2 na przykładach">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/pl-struts2-janv-2012/podsumowanie.html">
+      
+      
+        <link rel="prev" href="studium-przypadku---wersja-2.html">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>21. Podsumowanie - Wprowadzenie do STRUTS 2 na przykładach</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Wprowadzenie do STRUTS 2 na przykładach";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#21-podsumowanie" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Wprowadzenie do STRUTS 2 na przykładach" class="md-header__button md-logo" aria-label="Wprowadzenie do STRUTS 2 na przykładach" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Wprowadzenie do STRUTS 2 na przykładach
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              21. Podsumowanie
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Przełącz na tryb ciemny"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Przełącz na tryb ciemny" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Przełącz na tryb jasny"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Przełącz na tryb jasny" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/pl-struts2-janv-2012" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Wprowadzenie do STRUTS 2 na przykładach" class="md-nav__button md-logo" aria-label="Wprowadzenie do STRUTS 2 na przykładach" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Wprowadzenie do STRUTS 2 na przykładach
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/pl-struts2-janv-2012" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Witamy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="wprowadzenie.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pierwszy-przyklad.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Pierwszy przykład
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-02---wstrzykiwanie-parametrow-do-akcji.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Przykład 02 – Wstrzykiwanie parametrów do akcji
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-03---klucze-nawigacyjne.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Przykład 03 – Klucze nawigacyjne
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-04---internacjonalizacja.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Przykład 04 – Internacjonalizacja
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-05---formularz-wprowadzania-danych.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Przykład 05 – Formularz wprowadzania danych
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-05b---nawigacja-w-formularzu-wprowadzania-danych.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Przykład 05B – Nawigacja w formularzu wprowadzania danych
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-06---sesja.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Przykład 06 – Sesja
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-07---tagi-formularza.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Przykład 07 – Tagi formularza
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-08---elementy-zwiazane-z-listami.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Przykład 08 – Elementy związane z listami
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-09---konwersja-i-walidacja-liczb-calkowitych.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Przykład 09 – Konwersja i walidacja liczb całkowitych
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-09b---walidacja-modelu.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Przykład 09B – Walidacja modelu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-10---konwersja-i-walidacja-liczb-rzeczywistych.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Przykład 10 – Konwersja i walidacja liczb rzeczywistych
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-11---konwersja-i-walidacja-dat.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Przykład 11 – Konwersja i walidacja dat
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-12---rozne-konwersje-i-walidacje.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15. Przykład 12 – Różne konwersje i walidacje
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-13---kontekst-akcji.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16. Przykład 13 – kontekst akcji
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="przyklad-15---integracja-struts-2--spring.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17. Przykład 15 – Integracja Struts 2 / Spring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="studium-przypadku-struts-2--tiles--spring--hibernate--mysql.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    18. Studium przypadku: Struts 2 / Tiles / Spring / Hibernate / MySQL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="studium-przypadku---wersja-1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19. Studium przypadku – wersja 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="studium-przypadku---wersja-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    20. Studium przypadku – wersja 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="podsumowanie.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    21. Podsumowanie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p><span id="refheading92085522158564" name="refheading92085522158564" class="odt-bookmark-anchor"></span></p>
+<h1 id="21-podsumowanie">21. <span style="color: #365f91">Podsumowanie</span></h1>
+<p>Omówiono podstawy frameworka Struts 2 oraz zaprezentowano aplikację łączącą kilka technologii. Czytelnik na poziomie początkującym lub średniozaawansowanym znajdzie w tym dokumencie materiały do nauki i doskonalenia swoich umiejętności. Pozostaje jeszcze potrzeba posiadania podręcznika. Ponownie polecam książkę:</p>
+<p>„<strong>Struts 2 in</strong> Action” autorstwa Donalda Browna, Chada Michaela Davisa i Scotta Stanlicka, wydanego przez wydawnictwo Manning.</p>
+<p>Na zakończenie chciałbym przedstawić problemy, z którymi zetknąłem się podczas pisania przykładów zawartych w niniejszym dokumencie. Wspomniałem już o nieoczekiwanych zachowaniach Struts 2, zwłaszcza podczas wprowadzania liczb i dat. Oto kilka innych napotkanych problemów:</p>
+<p>Wyładujmy aplikację [pam-01] z serwera Tomcat:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000010E00000110D67F5588.png" width="189" height="190" style="display:inline-block; margin:4px;width:5.001cm;height:5.039cm;" class="odt-zoomable" data-zoom-src="images/100000000000010E00000110D67F5588.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Konsola Apache wyświetla wówczas następujące logi:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
+<span class="normal"><a href="#__codelineno-0-2">2</a></span>
+<span class="normal"><a href="#__codelineno-0-3">3</a></span>
+<span class="normal"><a href="#__codelineno-0-4">4</a></span>
+<span class="normal"><a href="#__codelineno-0-5">5</a></span>
+<span class="normal"><a href="#__codelineno-0-6">6</a></span>
+<span class="normal"><a href="#__codelineno-0-7">7</a></span>
+<span class="normal"><a href="#__codelineno-0-8">8</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">janv</span><span class="o">.</span> <span class="mi">05</span><span class="p">,</span> <span class="mi">2012</span> <span class="mi">11</span><span class="p">:</span><span class="mi">18</span><span class="p">:</span><span class="mi">58</span> <span class="n">AM</span> <span class="n">org</span><span class="o">.</span><span class="n">springframework</span><span class="o">.</span><span class="n">context</span><span class="o">.</span><span class="n">support</span><span class="o">.</span><span class="n">AbstractApplicationContext</span> <span class="n">doClose</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="n">Infos</span><span class="p">:</span> <span class="n">Closing</span> <span class="n">org</span><span class="o">.</span><span class="n">springframework</span><span class="o">.</span><span class="n">web</span><span class="o">.</span><span class="n">context</span><span class="o">.</span><span class="n">support</span><span class="o">.</span><span class="n">XmlWebApplicationContext</span><span class="o">@</span><span class="mi">57488</span><span class="n">b9c</span><span class="p">:</span> <span class="n">display</span> <span class="n">name</span> <span class="p">[</span><span class="n">Root</span> <span class="n">WebApplicationContext</span><span class="p">];</span> <span class="n">startup</span> <span class="n">date</span> <span class="p">[</span><span class="n">Thu</span> <span class="n">Jan</span> <span class="mi">05</span> <span class="mi">11</span><span class="p">:</span><span class="mi">18</span><span class="p">:</span><span class="mi">45</span> <span class="n">CET</span> <span class="mi">2012</span><span class="p">];</span> <span class="n">root</span> <span class="n">of</span> <span class="n">context</span> <span class="n">hierarchy</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="n">janv</span><span class="o">.</span> <span class="mi">05</span><span class="p">,</span> <span class="mi">2012</span> <span class="mi">11</span><span class="p">:</span><span class="mi">18</span><span class="p">:</span><span class="mi">58</span> <span class="n">AM</span> <span class="n">org</span><span class="o">.</span><span class="n">springframework</span><span class="o">.</span><span class="n">beans</span><span class="o">.</span><span class="n">factory</span><span class="o">.</span><span class="n">support</span><span class="o">.</span><span class="n">DefaultSingletonBeanRegistry</span> <span class="n">destroySingletons</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="n">Infos</span><span class="p">:</span> <span class="n">Destroying</span> <span class="n">singletons</span> <span class="ow">in</span> <span class="n">org</span><span class="o">.</span><span class="n">springframework</span><span class="o">.</span><span class="n">beans</span><span class="o">.</span><span class="n">factory</span><span class="o">.</span><span class="n">support</span><span class="o">.</span><span class="n">DefaultListableBeanFactory</span><span class="o">@</span><span class="mi">78</span><span class="n">ae9d8d</span><span class="p">:</span> <span class="n">defining</span> <span class="n">beans</span> <span class="p">[</span><span class="n">config</span><span class="p">,</span><span class="n">metier</span><span class="p">];</span> <span class="n">root</span> <span class="n">of</span> <span class="n">factory</span> <span class="n">hierarchy</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="n">janv</span><span class="o">.</span> <span class="mi">05</span><span class="p">,</span> <span class="mi">2012</span> <span class="mi">11</span><span class="p">:</span><span class="mi">18</span><span class="p">:</span><span class="mi">58</span> <span class="n">AM</span> <span class="n">org</span><span class="o">.</span><span class="n">apache</span><span class="o">.</span><span class="n">tiles</span><span class="o">.</span><span class="n">access</span><span class="o">.</span><span class="n">TilesAccess</span> <span class="n">setContainer</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6"></a><span class="n">Infos</span><span class="p">:</span> <span class="n">Removing</span> <span class="n">TilesContext</span> <span class="k">for</span> <span class="n">context</span><span class="p">:</span> <span class="n">org</span><span class="o">.</span><span class="n">apache</span><span class="o">.</span><span class="n">catalina</span><span class="o">.</span><span class="n">core</span><span class="o">.</span><span class="n">ApplicationContextFacade</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7"></a><span class="n">janv</span><span class="o">.</span> <span class="mi">05</span><span class="p">,</span> <span class="mi">2012</span> <span class="mi">11</span><span class="p">:</span><span class="mi">19</span><span class="p">:</span><span class="mi">00</span> <span class="n">AM</span> <span class="n">org</span><span class="o">.</span><span class="n">apache</span><span class="o">.</span><span class="n">catalina</span><span class="o">.</span><span class="n">startup</span><span class="o">.</span><span class="n">HostConfig</span> <span class="n">checkResources</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8"></a><span class="n">Infos</span><span class="p">:</span> <span class="n">Repli</span> <span class="p">(</span><span class="n">undeploy</span><span class="p">)</span> <span class="n">de</span> <span class="n">l</span><span class="s1">&#39;application web ayant pour chemin de contexte /pam-01</span>
+</code></pre></div></td></tr></table></div>
+<p>Wyładowanie przebiegło pomyślnie.</p>
+<p>W ten sam sposób wyładujmy aplikację [pam-02]. W tym przypadku logi będą wyglądały następująco:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-1-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-1-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-1-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-1-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-1-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-1-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-1-10">10</a></span>
+<span class="normal"><a href="#__codelineno-1-11">11</a></span>
+<span class="normal"><a href="#__codelineno-1-12">12</a></span>
+<span class="normal"><a href="#__codelineno-1-13">13</a></span>
+<span class="normal"><a href="#__codelineno-1-14">14</a></span>
+<span class="normal"><a href="#__codelineno-1-15">15</a></span>
+<span class="normal"><a href="#__codelineno-1-16">16</a></span>
+<span class="normal"><a href="#__codelineno-1-17">17</a></span>
+<span class="normal"><a href="#__codelineno-1-18">18</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">janv</span><span class="o">.</span> <span class="mi">05</span><span class="p">,</span> <span class="mi">2012</span> <span class="mi">11</span><span class="p">:</span><span class="mi">21</span><span class="p">:</span><span class="mi">07</span> <span class="n">AM</span> <span class="n">org</span><span class="o">.</span><span class="n">springframework</span><span class="o">.</span><span class="n">context</span><span class="o">.</span><span class="n">support</span><span class="o">.</span><span class="n">AbstractApplicationContext</span> <span class="n">doClose</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="n">Infos</span><span class="p">:</span> <span class="n">Closing</span> <span class="n">org</span><span class="o">.</span><span class="n">springframework</span><span class="o">.</span><span class="n">web</span><span class="o">.</span><span class="n">context</span><span class="o">.</span><span class="n">support</span><span class="o">.</span><span class="n">XmlWebApplicationContext</span><span class="o">@</span><span class="mi">5</span><span class="n">d9131fa</span><span class="p">:</span> <span class="n">display</span> <span class="n">name</span> <span class="p">[</span><span class="n">Root</span> <span class="n">WebApplicationContext</span><span class="p">];</span> <span class="n">startup</span> <span class="n">date</span> <span class="p">[</span><span class="n">Thu</span> <span class="n">Jan</span> <span class="mi">05</span> <span class="mi">11</span><span class="p">:</span><span class="mi">11</span><span class="p">:</span><span class="mi">10</span> <span class="n">CET</span> <span class="mi">2012</span><span class="p">];</span> <span class="n">root</span> <span class="n">of</span> <span class="n">context</span> <span class="n">hierarchy</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="n">janv</span><span class="o">.</span> <span class="mi">05</span><span class="p">,</span> <span class="mi">2012</span> <span class="mi">11</span><span class="p">:</span><span class="mi">21</span><span class="p">:</span><span class="mi">07</span> <span class="n">AM</span> <span class="n">org</span><span class="o">.</span><span class="n">springframework</span><span class="o">.</span><span class="n">beans</span><span class="o">.</span><span class="n">factory</span><span class="o">.</span><span class="n">support</span><span class="o">.</span><span class="n">DefaultSingletonBeanRegistry</span> <span class="n">destroySingletons</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="n">Infos</span><span class="p">:</span> <span class="n">Destroying</span> <span class="n">singletons</span> <span class="ow">in</span> <span class="n">org</span><span class="o">.</span><span class="n">springframework</span><span class="o">.</span><span class="n">beans</span><span class="o">.</span><span class="n">factory</span><span class="o">.</span><span class="n">support</span><span class="o">.</span><span class="n">DefaultListableBeanFactory</span><span class="o">@</span><span class="mi">7</span><span class="n">b66d238</span><span class="p">:</span> <span class="n">defining</span> <span class="n">beans</span> <span class="p">[</span><span class="n">config</span><span class="p">,</span><span class="n">metier</span><span class="p">,</span><span class="n">employeDao</span><span class="p">,</span><span class="n">indemniteDao</span><span class="p">,</span><span class="n">cotisationDao</span><span class="p">,</span><span class="n">entityManagerFactory</span><span class="p">,</span><span class="n">dataSource</span><span class="p">,</span><span class="n">org</span><span class="o">.</span><span class="n">springframework</span><span class="o">.</span><span class="n">aop</span><span class="o">.</span><span class="n">config</span><span class="o">.</span><span class="n">internalAutoProxyCreator</span><span class="p">,</span><span class="n">org</span><span class="o">.</span><span class="n">springframework</span><span class="o">.</span><span class="n">transaction</span><span class="o">.</span><span class="n">annotation</span><span class="o">.</span><span class="n">AnnotationTransactionAttributeSource</span><span class="c1">#0,org.springframework.transaction.interceptor.TransactionInterceptor#0,org.springframework.transaction.config.internalTransactionAdvisor,txManager,org.springframework.dao.annotation.PersistenceExceptionTranslationPostProcessor#0,org.springframework.orm.jpa.support.PersistenceAnnotationBeanPostProcessor#0]; korzeń hierarchii fabrycznej</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="n">janv</span><span class="o">.</span> <span class="mi">05</span><span class="p">,</span> <span class="mi">2012</span> <span class="mi">11</span><span class="p">:</span><span class="mi">21</span><span class="p">:</span><span class="mi">07</span> <span class="n">AM</span> <span class="n">org</span><span class="o">.</span><span class="n">springframework</span><span class="o">.</span><span class="n">orm</span><span class="o">.</span><span class="n">jpa</span><span class="o">.</span><span class="n">AbstractEntityManagerFactoryBean</span> <span class="n">destroy</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6"></a><span class="n">Infos</span><span class="p">:</span> <span class="n">Closing</span> <span class="n">JPA</span> <span class="n">EntityManagerFactory</span> <span class="k">for</span> <span class="n">persistence</span> <span class="n">unit</span> <span class="s1">&#39;pam-PU&#39;</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7"></a><span class="n">janv</span><span class="o">.</span> <span class="mi">05</span><span class="p">,</span> <span class="mi">2012</span> <span class="mi">11</span><span class="p">:</span><span class="mi">21</span><span class="p">:</span><span class="mi">07</span> <span class="n">AM</span> <span class="n">org</span><span class="o">.</span><span class="n">hibernate</span><span class="o">.</span><span class="n">impl</span><span class="o">.</span><span class="n">SessionFactoryImpl</span> <span class="n">close</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8"></a><span class="n">Infos</span><span class="p">:</span> <span class="n">closing</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9"></a><span class="n">janv</span><span class="o">.</span> <span class="mi">05</span><span class="p">,</span> <span class="mi">2012</span> <span class="mi">11</span><span class="p">:</span><span class="mi">21</span><span class="p">:</span><span class="mi">07</span> <span class="n">AM</span> <span class="n">org</span><span class="o">.</span><span class="n">apache</span><span class="o">.</span><span class="n">tiles</span><span class="o">.</span><span class="n">access</span><span class="o">.</span><span class="n">TilesAccess</span> <span class="n">setContainer</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10"></a><span class="n">Infos</span><span class="p">:</span> <span class="n">Removing</span> <span class="n">TilesContext</span> <span class="k">for</span> <span class="n">context</span><span class="p">:</span> <span class="n">org</span><span class="o">.</span><span class="n">apache</span><span class="o">.</span><span class="n">catalina</span><span class="o">.</span><span class="n">core</span><span class="o">.</span><span class="n">ApplicationContextFacade</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11"></a><span class="n">janv</span><span class="o">.</span> <span class="mi">05</span><span class="p">,</span> <span class="mi">2012</span> <span class="mi">11</span><span class="p">:</span><span class="mi">21</span><span class="p">:</span><span class="mi">07</span> <span class="n">AM</span> <span class="n">org</span><span class="o">.</span><span class="n">apache</span><span class="o">.</span><span class="n">catalina</span><span class="o">.</span><span class="n">loader</span><span class="o">.</span><span class="n">WebappClassLoader</span> <span class="n">clearReferencesJdbc</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12"></a><span class="n">Grave</span><span class="p">:</span> <span class="n">The</span> <span class="n">web</span> <span class="n">application</span> <span class="p">[</span><span class="o">/</span><span class="n">pam</span><span class="o">-</span><span class="mi">02</span><span class="p">]</span> <span class="n">registered</span> <span class="n">the</span> <span class="n">JDBC</span> <span class="n">driver</span> <span class="p">[</span><span class="n">com</span><span class="o">.</span><span class="n">mysql</span><span class="o">.</span><span class="n">jdbc</span><span class="o">.</span><span class="n">Driver</span><span class="p">]</span> <span class="n">but</span> <span class="n">failed</span> <span class="n">to</span> <span class="n">unregister</span> <span class="n">it</span> <span class="n">when</span> <span class="n">the</span> <span class="n">web</span> <span class="n">application</span> <span class="n">was</span> <span class="n">stopped</span><span class="o">.</span> <span class="n">To</span> <span class="n">prevent</span> <span class="n">a</span> <span class="n">memory</span> <span class="n">leak</span><span class="p">,</span> <span class="n">the</span> <span class="n">JDBC</span> <span class="n">Driver</span> <span class="n">has</span> <span class="n">been</span> <span class="n">forcibly</span> <span class="n">unregistered</span><span class="o">.</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13"></a><span class="n">janv</span><span class="o">.</span> <span class="mi">05</span><span class="p">,</span> <span class="mi">2012</span> <span class="mi">11</span><span class="p">:</span><span class="mi">21</span><span class="p">:</span><span class="mi">07</span> <span class="n">AM</span> <span class="n">org</span><span class="o">.</span><span class="n">apache</span><span class="o">.</span><span class="n">catalina</span><span class="o">.</span><span class="n">loader</span><span class="o">.</span><span class="n">WebappClassLoader</span> <span class="n">clearReferencesThreads</span>
+<a id="__codelineno-1-14" name="__codelineno-1-14"></a><span class="n">Grave</span><span class="p">:</span> <span class="n">The</span> <span class="n">web</span> <span class="n">application</span> <span class="p">[</span><span class="o">/</span><span class="n">pam</span><span class="o">-</span><span class="mi">02</span><span class="p">]</span> <span class="n">appears</span> <span class="n">to</span> <span class="n">have</span> <span class="n">started</span> <span class="n">a</span> <span class="n">thread</span> <span class="n">named</span> <span class="p">[</span><span class="n">Timer</span><span class="o">-</span><span class="mi">0</span><span class="p">]</span> <span class="n">but</span> <span class="n">has</span> <span class="n">failed</span> <span class="n">to</span> <span class="n">stop</span> <span class="n">it</span><span class="o">.</span> <span class="n">This</span> <span class="ow">is</span> <span class="n">very</span> <span class="n">likely</span> <span class="n">to</span> <span class="n">create</span> <span class="n">a</span> <span class="n">memory</span> <span class="n">leak</span><span class="o">.</span>
+<a id="__codelineno-1-15" name="__codelineno-1-15"></a><span class="n">janv</span><span class="o">.</span> <span class="mi">05</span><span class="p">,</span> <span class="mi">2012</span> <span class="mi">11</span><span class="p">:</span><span class="mi">21</span><span class="p">:</span><span class="mi">07</span> <span class="n">AM</span> <span class="n">org</span><span class="o">.</span><span class="n">apache</span><span class="o">.</span><span class="n">catalina</span><span class="o">.</span><span class="n">loader</span><span class="o">.</span><span class="n">WebappClassLoader</span> <span class="n">clearReferencesThreads</span>
+<a id="__codelineno-1-16" name="__codelineno-1-16"></a><span class="n">Grave</span><span class="p">:</span> <span class="n">The</span> <span class="n">web</span> <span class="n">application</span> <span class="p">[</span><span class="o">/</span><span class="n">pam</span><span class="o">-</span><span class="mi">02</span><span class="p">]</span> <span class="n">appears</span> <span class="n">to</span> <span class="n">have</span> <span class="n">started</span> <span class="n">a</span> <span class="n">thread</span> <span class="n">named</span> <span class="p">[</span><span class="n">MySQL</span> <span class="n">Statement</span> <span class="n">Cancellation</span> <span class="n">Timer</span><span class="p">]</span> <span class="n">but</span> <span class="n">has</span> <span class="n">failed</span> <span class="n">to</span> <span class="n">stop</span> <span class="n">it</span><span class="o">.</span> <span class="n">This</span> <span class="ow">is</span> <span class="n">very</span> <span class="n">likely</span> <span class="n">to</span> <span class="n">create</span> <span class="n">a</span> <span class="n">memory</span> <span class="n">leak</span><span class="o">.</span>
+<a id="__codelineno-1-17" name="__codelineno-1-17"></a><span class="n">janv</span><span class="o">.</span> <span class="mi">05</span><span class="p">,</span> <span class="mi">2012</span> <span class="mi">11</span><span class="p">:</span><span class="mi">21</span><span class="p">:</span><span class="mi">08</span> <span class="n">AM</span> <span class="n">org</span><span class="o">.</span><span class="n">apache</span><span class="o">.</span><span class="n">catalina</span><span class="o">.</span><span class="n">startup</span><span class="o">.</span><span class="n">HostConfig</span> <span class="n">checkResources</span>
+<a id="__codelineno-1-18" name="__codelineno-1-18"></a><span class="n">Infos</span><span class="p">:</span> <span class="n">Repli</span> <span class="p">(</span><span class="n">undeploy</span><span class="p">)</span> <span class="n">de</span> <span class="n">l</span><span class="s1">&#39;application web ayant pour chemin de contexte /pam-02</span>
+</code></pre></div></td></tr></table></div>
+<p>W wierszach 12, 14 i 16 zgłaszane są poważne błędy. Dwa z nich wskazują na możliwość wystąpienia wycieku pamięci. Rzeczywiście, aplikacja [pam-02] wykazuje wycieki pamięci. Po pewnym czasie aplikacja przestaje działać. Należy wówczas zamknąć NetBeans i ponownie wdrożyć aplikację.</p>
+<p>Wszystkie błędy dotyczą wątków. Aplikacja [pam-02] sama w sobie nie korzysta z wątków. Należy zatem podejrzewać wykorzystywane frameworki: Struts 2, Spring 2.5 oraz Tiles. Można z dużym prawdopodobieństwem wykluczyć Tiles, który prawdopodobnie nie obsługuje wątków. Pozostają Struts i Spring.</p>
+<p>Przeprowadzamy zatem kolejny eksperyment:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004F00000010B41EFCBAD.png" width="632" height="134" style="display:inline-block; margin:4px;width:16.722cm;height:3.533cm;" class="odt-zoomable" data-zoom-src="images/10000000000004F00000010B41EFCBAD.png" /></td></tr></table>
+
+<p>Wdrażamy warstwę [web] z wykorzystaniem frameworka JSF zamiast Struts 2. Nic innego się nie zmienia. Otrzymujemy wówczas te same komunikaty o błędach, co w przypadku Struts 2.</p>
+<p>Wydaje się więc, że winowajcą jest Spring, puli połączeń <strong>dbcp</strong> używanej tutaj przez Spring, albo ja sam, jeśli nie wykorzystałem Springa właściwie. Być może pominąłem konfigurację Springa, która pozwoliłaby na wyczyszczenie utworzonych wątków, być może... Rozwiązanie tego problemu wycieku pamięci pozostaje więc do znalezienia.</p>
+<p>Kolejny eksperyment. IDE NetBeans instaluje się wraz z serwerami Tomcat i GlassFish. Spróbujmy uruchomić na GlassFish aplikację utworzoną w tym dokumencie:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004F50000037B1D85EE4A.png" width="635" height="446" style="display:inline-block; margin:4px;width:16.789cm;height:11.788cm;" class="odt-zoomable" data-zoom-src="images/10000000000004F50000037B1D85EE4A.png" /></td></tr></table>
+
+<ul>
+  <li>w [2] właściwości projektu [exemple-08] [1]
+  </li>
+  <li>w [3] – wybór serwera WWW
+  </li>
+</ul>
+
+<p>Oto strona wyświetlona w przeglądarce:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000034200000210318DF67E.png" width="417" height="264" style="display:inline-block; margin:4px;width:11.033cm;height:6.985cm;" class="odt-zoomable" data-zoom-src="images/100000000000034200000210318DF67E.png" /></td></tr></table>
+
+<p>Oczekiwana przenośność nie została osiągnięta. Wystąpiły tutaj dwa błędy:</p>
+<ul>
+  <li>w [1] nie zadziałała internacjonalizacja
+  </li>
+  <li>w [2] wystąpił wyjątek
+  </li>
+</ul>
+
+<p>W przypadku większości aplikacji opracowanych w niniejszym dokumencie występują te same dwa błędy. Nie próbowałem rozwiązać tego nowego problemu.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Ten kurs-samouczek, napisany przez <strong>Serge'a Tahé</strong>, jest udostępniany publicznie na warunkach
+        <em>Creative Commons Uznanie autorstwa – Bez wykorzystania komercyjnego –
+        Na tych samych warunkach 3.0 Niezmienione</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
